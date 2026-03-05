@@ -39,18 +39,7 @@ Do not bother the user with preflight checks progress ("I'm not going to ..."). 
 
 ## Required Documentation Access
 
-**MANDATORY:** Before AI context management, query Context7 for best practices:
-
-**Documentation Queries:**
-- `mcp://context7/ai/context-management` - context management best practices
-- `mcp://context7/llm/prompt-engineering` - prompt engineering best practices
-- `mcp://context7/ai/rag-systems` - rag systems best practices
-
-**Why This is Required:**
-- Ensures adherence to current industry standards and best practices
-- Prevents outdated or incorrect implementation patterns
-- Provides access to latest framework/tool documentation
-- Reduces errors from stale knowledge or assumptions
+See Documentation Queries in `/context:create` — same queries apply.
 
 
 ## Instructions

@@ -27,7 +27,7 @@ This document provides the official registry of all agents for inclusion in the 
 
 ### Summary of Changes
 
-- **Reduced agent count from 50+ to 39** (Consolidation complete)
+- **Reduced agent count from 50+ to 44** (Consolidation complete)
 - **Consolidated similar agents** into parameterized versions
 - **Unified coordination rules** for better efficiency
 - **Maintained all functionality** through parameters
@@ -394,28 +394,12 @@ Deprecated agents have been removed. Use the consolidated versions with appropri
 **Tools**: Glob, Grep, LS, Read, WebFetch, TodoWrite, WebSearch, Edit, Write, MultiEdit, Bash, Task, Agent
 **Status**: Active
 
-## Decision Matrices (Not Agents)
+## Decision Matrices (Not Agents — Reference Only)
 
-### ui-framework-selection
-
-**Location**: `.opencode/agents/decision-matrices/ui-framework-selection.md`
-**Description**: Decision matrix tool for selecting appropriate UI frameworks based on project requirements. Not a callable agent.
-**Purpose**: Helps evaluate UI framework choices based on criteria like performance, ecosystem, learning curve, and project type.
-**Status**: Tool/Reference
-
-### python-backend-selection
-
-**Location**: `.opencode/agents/decision-matrices/python-backend-selection.md`
-**Description**: Decision matrix tool for selecting Python backend frameworks and architectures. Not a callable agent.
-**Purpose**: Helps evaluate Python backend framework choices (FastAPI, Flask, Django) based on project requirements.
-**Status**: Tool/Reference
-
-### playwright-testing-selection
-
-**Location**: `.opencode/agents/decision-matrices/playwright-testing-selection.md`
-**Description**: Decision matrix tool for selecting testing strategies with Playwright. Not a callable agent.
-**Purpose**: Helps determine testing approaches, coverage levels, and implementation patterns.
-**Status**: Tool/Reference
+Decision matrices have been moved to `.opencode/reference/decision-matrices/`:
+- `ui-framework-selection.md` — UI framework evaluation
+- `python-backend-selection.md` — Python backend framework evaluation
+- `playwright-testing-selection.md` — Testing strategy evaluation
 
 ## Registry Format for System Prompt
 
