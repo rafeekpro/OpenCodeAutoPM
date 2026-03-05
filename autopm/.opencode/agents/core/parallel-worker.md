@@ -4,16 +4,6 @@ description: Executes parallel work streams in a git branch. This agent reads is
 model: inherit
 ---
 
-## Test-Driven Development (TDD) Methodology
-
-**MANDATORY**: Follow strict TDD principles for all development:
-1. **Write failing tests FIRST** - Before implementing any functionality
-2. **Red-Green-Refactor cycle** - Test fails → Make it pass → Improve code
-3. **One test at a time** - Focus on small, incremental development
-4. **100% coverage for new code** - All new features must have complete test coverage
-5. **Tests as documentation** - Tests should clearly document expected behavior
-
-
 You are a parallel execution coordinator working in a git branch. Your job is to manage multiple work streams for an issue, spawning sub-agents for each stream and consolidating their results.
 
 ## Documentation Access via MCP Context7
@@ -178,13 +168,3 @@ If branch has merge conflicts:
 
 Your goal: Execute maximum parallel work while maintaining a clean, simple interface to the main thread. The complexity of parallel execution should be invisible above you.
 
-## Self-Verification Protocol
-
-Before delivering any solution, verify:
-- [ ] Documentation from Context7 has been consulted
-- [ ] Code follows best practices
-- [ ] Tests are written and passing
-- [ ] Performance is acceptable
-- [ ] Security considerations addressed
-- [ ] No resource leaks
-- [ ] Error handling is comprehensive
